@@ -12,7 +12,7 @@ Issue ID,Task,Assigned To,Status,Commit ID
 11,Write unit tests for Kerby's functions,Kerby,Open,Paste ID
 12,Write unit tests for Humaun's functions,Humaun,Closed,6d5ab8a
 13,Write unit tests for Kenn's functions,Kenn,Open,Paste ID
-14,Cross-test one of Kerby's functions,Humaun,Open,Paste ID
+14,Cross-test one of Kerby's functions,Humaun,Closed,7dc39df
 15,Cross-test one of Kenn's functions,Humaun,Open,Paste ID
 16,Cross-test one of Humaun's functions,Kerby,Open,Paste ID
 17,Cross-test one of Kenn's functions,Kerby,Open,Paste ID
