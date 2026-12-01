@@ -19,5 +19,5 @@ Issue ID,Task,Assigned To,Status,Commit ID
 18,Cross-test one of Humaun's functions,Kenn,Open,Paste ID
 19,Cross-test one of Kerby's functions,Kenn,Open,Paste ID
 20,Integrate all functions into my_math.py,Humaun,Open,Paste ID
-21,Complete README.md documentation,Kerby,Open,Paste ID
+21,Complete README.md documentation,Kerby,Closed,9b631bc
 22,Run and verify all unit tests,All Members,Open,Paste ID
