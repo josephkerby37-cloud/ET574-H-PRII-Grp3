@@ -3,8 +3,8 @@ Issue ID,Task,Assigned To,Status,Commit ID
 2,Confirm function assignments,Kerby,Closed,N/A
 3,Confirm function assignments,Kenn,Pending,N/A
 4,Create my_math.py and test_math.py,Humaun,Closed,db73f54
-5,Implement sqrt(x),Kerby,Open,Paste ID
-6,Implement area_of_circle(r),Kerby,Open,Paste ID
+5,Implement sqrt(x),Kerby,Closed,0e6c832
+6,Implement area_of_circle(r),Kerby,Closed,0e6c832
 7,Implement factorial(n),Humaun,Closed,ffdb36d
 8,Implement volume_of_sphere(r),Humaun,Closed,c4d6cb9
 9,Select and implement core function,Kenn,Pending,Paste ID
@@ -13,11 +13,11 @@ Issue ID,Task,Assigned To,Status,Commit ID
 12,Write unit tests for Humaun's functions,Humaun,Closed,6d5ab8a
 13,Write unit tests for Kenn's functions,Kenn,Open,Paste ID
 14,Cross-test one of Kerby's functions,Humaun,Closed,7dc39df
-15,Cross-test one of Kenn's functions,Humaun,Open,Paste ID
-16,Cross-test one of Humaun's functions,Kerby,Open,Paste ID
-17,Cross-test one of Kenn's functions,Kerby,Open,Paste ID
+15,Cross-test one of Kenn's functions,Humaun,N/A,N/A
+16,Cross-test one of Humaun's functions,Kerby,Closed,0e6c832
+17,Cross-test one of Kenn's functions,Kerby,N/A,N/A
 18,Cross-test one of Humaun's functions,Kenn,Open,Paste ID
 19,Cross-test one of Kerby's functions,Kenn,Open,Paste ID
-20,Integrate all functions into my_math.py,Humaun,Open,Paste ID
+20,Integrate all functions into my_math.py,Humaun,Closed,7dc39df
 21,Complete README.md documentation,Kerby,Closed,9b631bc
-22,Run and verify all unit tests,All Members,Open,Paste ID
+22,Run and verify all unit tests,All Members,Closed,N/A
