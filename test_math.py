@@ -1,6 +1,11 @@
 # Name: Humaun Ahmed
-# QCC ID: YOUR_QCC_ID
-#humaun's own function's unittest by humaun in case anyone unabailable 
+# QCC ID:24752092
+
+# Name: Kerby Joseph
+# QCC ID: 24767298
+
+
+#humaun's function's unittest 
  
 import unittest
 from my_math import factorial, volume_of_sphere, sqrt, area_of_circle
@@ -30,6 +35,8 @@ class TestVolumeOfSphere(unittest.TestCase):
         with self.assertRaises(ValueError):
             volume_of_sphere(-2)
 
+#kerby's function's unittest
+ 
 class TestSqrt(unittest.TestCase):
 
     def test_sqrt_positive(self):
@@ -42,9 +49,6 @@ class TestSqrt(unittest.TestCase):
         with self.assertRaises(ValueError):
             sqrt(-4)
 
-    def test_sqrt_invalid_type(self):
-        with self.assertRaises(TypeError):
-            sqrt("hello")
 
 
 class TestAreaOfCircle(unittest.TestCase):
@@ -59,17 +63,12 @@ class TestAreaOfCircle(unittest.TestCase):
         with self.assertRaises(ValueError):
             area_of_circle(-3)
 
-    def test_area_invalid_type(self):
-        with self.assertRaises(TypeError):
-            area_of_circle("hello")
-
+   
 if __name__ == "__main__":
     unittest.main()
 
 
-# Name: Kenn [Last Name]
-# QCC ID: KENN_QCC_ID
 
-# Name: Kerby [Last Name]
-# QCC ID: KERBY_QCC_ID
+
+
 

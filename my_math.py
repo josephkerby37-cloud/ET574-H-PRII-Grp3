@@ -1,10 +1,8 @@
-import math
-
 # Name: Humaun Ahmed
 # QCC ID: YOUR_QCC_ID
 
 
-
+import math
 
 def factorial(n):
     """
@@ -49,11 +47,8 @@ def volume_of_sphere(r):
     return volume
 
 
-# Name: Kerby [Last Name]
-# QCC ID: KERBY_QCC_ID
-
-# Name: Kenn [Last Name]
-# QCC ID: KENN_QCC_ID
+# Name: Kerby Joseph
+# QCC ID: 24767298
 
 
 def sqrt(x):
@@ -86,3 +81,6 @@ def area_of_circle(r):
         raise ValueError("Radius must be non-negative")
 
     return math.pi * (r ** 2)
+
+# Name: Kenn [Last Name]
+# QCC ID: KENN_QCC_ID
